@@ -1,10 +1,10 @@
 # Gran Bazar
 
-> Botiga a Av. de Francesc Macià, 52, Vilanova i la Geltrú. Gran Bazar, amb atenció directa i telèfon de contacte.
+> Botiga a Av. de Francesc Macià, 52, , Vilanova i la Geltrú. Gran Bazar, amb atenció directa i telèfon de contacte.
 
 Botiga · Vilanova i la Geltrú.
 
-Gran Bazar és botiga a Av. de Francesc Macià, 52, a Vilanova i la Geltrú.
+Gran Bazar és botiga a Av. de Francesc Macià, 52, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://granbazar.vilanovailageltru.info/) — default
-- [Español](https://granbazar.vilanovailageltru.info/es/)
-- [English](https://granbazar.vilanovailageltru.info/en/)
+- [Català](https://gran-bazar.vilanovailageltru.info/) — default
+- [Español](https://gran-bazar.vilanovailageltru.info/es/)
+- [English](https://gran-bazar.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://granbazar.vilanovailageltru.info
-- Sitemap: https://granbazar.vilanovailageltru.info/sitemap.xml
+- Home: https://gran-bazar.vilanovailageltru.info
+- Sitemap: https://gran-bazar.vilanovailageltru.info/sitemap.xml
